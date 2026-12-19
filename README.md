@@ -36,4 +36,4 @@ to use this just open the site and then scroll!
 
 ## ai-usage
 
-i used ai for the bg coor and the idea thts it.
+i used ai for the bg color and for text.
